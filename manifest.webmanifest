@@ -1,0 +1,14 @@
+{
+  "name": "Cap — mon planning",
+  "short_name": "Cap",
+  "description": "Planning personnel et coach de productivité",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d20",
+  "theme_color": "#100d20",
+  "icons": [
+    { "src": "icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
